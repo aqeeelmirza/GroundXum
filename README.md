@@ -1,14 +1,25 @@
-# GroundXum
+<div align="center">
 
-Entity-level hallucination audit for generative video summarization
+# GroundXum: Entity-level Hallucination Audit for Generative Video Summarization
 
-**Maham Nazir**<sup>1</sup>, **Marco Cristani**<sup>2</sup>, **Francesco Setti**<sup>2</sup>, **Muhammad Aqeel**<sup>2</sup>  
-<sup>1</sup>Beihang University · <sup>2</sup>University of Verona  
-Contact: muhammad.aqeel@univr.it
+<a href="https://orcid.org/0009-0004-1832-297X"><b>Maham Nazir</b></a><sup>1</sup> &nbsp;·&nbsp;
+<a href="https://orcid.org/0000-0002-0523-6042"><b>Marco Cristani</b></a><sup>2</sup> &nbsp;·&nbsp;
+<a href="https://orcid.org/0000-0002-0015-5534"><b>Francesco Setti</b></a><sup>2</sup> &nbsp;·&nbsp;
+<a href="https://orcid.org/0009-0000-5095-605X"><b>Muhammad Aqeel</b></a><sup>2</sup>
+
+<sup>1</sup>Beihang University, China &nbsp;&nbsp; <sup>2</sup>University of Verona, Italy
+
+<img src="https://img.shields.io/badge/RRPR%20%40%20ICPR-2026-blue" alt="RRPR @ ICPR 2026">
+<img src="https://img.shields.io/badge/CVIU-under%20review-lightgrey" alt="CVIU under review">
+<img src="https://img.shields.io/badge/Data-CC%20BY--NC%204.0-green" alt="Data license CC BY-NC 4.0">
+
+</div>
+
+---
 
 GroundXum audits hallucination in generative video summarization by extracting the entities a summary names and testing whether each is visually observable in the source video, using BLIP-ITM and CLIP as grounding scorers and Qwen2.5-VL-7B as the visual-presence judge.
 
-This repository accompanies two papers:
+## Papers
 
 > **Video-Grounded Factuality: An Entity-level Hallucination Audit for Generative Video Summarization and Its Sensitivity to Design Choices**  
 > M. Nazir, F. Setti, M. Aqeel  
@@ -19,8 +30,6 @@ This repository accompanies two papers:
 > Reproducible Research in Pattern Recognition (RRPR 2026), International Conference on Pattern Recognition (ICPR 2026), Springer Nature
 
 Every table and figure in the RRPR paper regenerates from the cached outputs in this repository. All analyses except the judge-prompt sweep and the determinism check run on CPU in under 30 seconds and need neither the source videos nor a GPU.
-
-Repository: [https://github.com/aqeeelmirza/GroundXum](https://github.com/aqeeelmirza/GroundXum)
 
 ## Repository structure
 
@@ -139,3 +148,7 @@ The grids are derived from the [YouCook2](http://youcook2.eecs.umich.edu/) and [
   year      = {2026}
 }
 ```
+
+## Contact
+
+Muhammad Aqeel: muhammad.aqeel@univr.it
