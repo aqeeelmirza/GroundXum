@@ -11,6 +11,7 @@
 
 <img src="https://img.shields.io/badge/RRPR%20%40%20ICPR-2026-blue" alt="RRPR @ ICPR 2026">
 <img src="https://img.shields.io/badge/CVIU-under%20review-lightgrey" alt="CVIU under review">
+<img src="https://img.shields.io/badge/License-MIT-yellowgreen" alt="License MIT">
 <img src="https://img.shields.io/badge/Data-CC%20BY--NC%204.0-green" alt="Data license CC BY-NC 4.0">
 
 </div>
@@ -122,10 +123,17 @@ The 4x4 keyframe grids are needed only for the GPU steps (judge-prompt sweep and
 
 **[Download keyframe grids](https://zenodo.org/records/21227987?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImU5NjhlNDIzLWI5NTgtNDhlNC05YTE0LTE2NTBlOTE1NjUyNiIsImRhdGEiOnt9LCJyYW5kb20iOiIwMjVhZDU1OGM5MWIxMzQ5ZGQ4YTllMDY1NWU4OGEzOSJ9.d4lOLDfKsF87-OwPi2wrxfrMaG7g0uca91V-A01wFxRCWXJGa6pdiYc1I1sMSry5syhI_AiY17k0KJwG4TW_tg)**
 
-| File | Contents | Size | MD5 |
-|---|---|---|---|
-| `frames_youcook2.zip` | 457 grid PNGs, YouCook2 test split | 593.37 MB | `7c1f734505ce7ebdfc8e46aa60506a8d` |
-| `frames_videoxum.zip` | 4,000 grid PNGs, VideoXum test split | 4.72 GB | `e2e89b87d026c5224342caeb352b8db0` |
+| File | Contents | Size |
+|---|---|---|
+| `frames_youcook2.zip` | 457 grid PNGs, YouCook2 test split | 593&nbsp;MB |
+| `frames_videoxum.zip` | 4,000 grid PNGs, VideoXum test split | 4.72&nbsp;GB |
+
+Verify the downloads with `md5sum -c` against:
+
+```
+7c1f734505ce7ebdfc8e46aa60506a8d  frames_youcook2.zip
+e2e89b87d026c5224342caeb352b8db0  frames_videoxum.zip
+```
 
 Extract both archives to `outputs/annotation/frames/{youcook2,videoxum}/`. The RRPR GPU steps use only the YouCook2 grids, so `frames_youcook2.zip` alone is enough to reproduce that paper.
 
@@ -148,6 +156,10 @@ The grids are derived from the [YouCook2](http://youcook2.eecs.umich.edu/) and [
   year      = {2026}
 }
 ```
+
+## License
+
+Code: [MIT](LICENSE). Keyframe grids: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), subject to the terms of the source datasets.
 
 ## Contact
 
